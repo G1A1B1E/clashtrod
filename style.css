@@ -1,0 +1,26 @@
+/* style.css */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: Arial, sans-serif; background: linear-gradient(#71c671 0%, #71c671 70%, #4ea1f1 70%, #4ea1f1 100%); overflow:hidden; user-select:none;}
+#game-container {position:relative; width:1280px; height:720px; margin:0 auto;}
+canvas {border:2px solid #333; display:block;}
+
+#ui-container {position:absolute; bottom:0; width:100%; display:flex; flex-direction:column; align-items:center; pointer-events:none;}
+#cards-container {display:flex; justify-content:center; gap:10px; margin-bottom:10px; pointer-events:auto;}
+.card {width:80px; height:110px; background:#fff; border-radius:8px; box-shadow:0 3px 6px rgba(0,0,0,0.3); text-align:center; font-weight:bold; cursor:pointer; display:flex; flex-direction:column; justify-content:space-between; padding:5px; transition:transform 0.1s;}
+.card:hover {transform:translateY(-5px);}
+.card img {width:60px; height:60px; margin:0 auto;}
+
+#elixir-bar {position:relative; width:400px; height:20px; background:#333; border-radius:10px; overflow:hidden; margin-bottom:10px;}
+#elixir-fill {height:100%; width:0%; background:#00f; border-radius:10px; transition:width 0.2s;}
+
+#timer-display {font-size:24px; font-weight:bold; color:white; text-shadow:1px 1px #000; margin-bottom:5px;}
+#crowns-container {font-size:20px; color:white; margin-bottom:10px;}
+button {pointer-events:auto; margin:5px; padding:5px 10px; font-weight:bold; border-radius:5px; border:none; cursor:pointer;}
+#restart-btn {background:#0f0;}
+#mute-btn {background:#f00;}
+
+.tower {position:absolute; width:40px; height:40px; border-radius:4px; text-align:center;}
+.troop {position:absolute; width:20px; height:20px; border-radius:50%;}
+.hp-bar {position:absolute; height:4px; background:red; top:-6px; border-radius:2px;}
+.damage-number {position:absolute; font-weight:bold; color:yellow; text-shadow:1px 1px black; animation:floatUp 0.8s forwards;}
+@keyframes floatUp {0% { transform:translateY(0px); opacity:1; } 100% { transform:translateY(-30px); opacity:0; }}

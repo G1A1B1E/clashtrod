@@ -1,0 +1,28 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Clash Royale Mini Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-container">
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+    <div id="ui-container">
+        <div id="elixir-bar"><div id="elixir-fill"></div></div>
+        <div id="cards-container"></div>
+        <div id="timer-display">03:00</div>
+        <div id="crowns-container"><span id="player-crowns">0</span> : <span id="ai-crowns">0</span></div>
+        <button id="restart-btn">Restart</button>
+        <button id="mute-btn">Mute</button>
+    </div>
+</div>
+<script type="module" src="game.js"></script>
+<script type="module" src="troop.js"></script>
+<script type="module" src="tower.js"></script>
+<script type="module" src="ai.js"></script>
+<script type="module" src="ui.js"></script>
+<script type="module" src="utils.js"></script>
+</body>
+</html>
